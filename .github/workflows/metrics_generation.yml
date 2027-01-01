@@ -5,11 +5,11 @@ on:
   push: { branches: [ "main" ] }
 jobs:
   github-metrics:
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-latest
     permissions:
       contents: write
     steps:
-      - uses: KennethTrecy/metrics@b53107d5cea583f38c40809051f606db19a2a4cf
+      - uses: KennethTrecy/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
           config_display: regular
