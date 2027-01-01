@@ -26,7 +26,7 @@ He had experienced several frameworks and tools over time. Check out his page to
 		<img title="SvelteKit" src="https://img.shields.io/badge/%20-SvelteKit-FF3E00?style=for-the-badge">
 	</a>
 	<a href="https://daisyui.com/">
-		<img title="daisyUI" src="https://img.shields.io/badge/%20-daisyUI-daisyUI?style=for-the-badge">
+		<img title="daisyUI" src="https://img.shields.io/badge/%20-daisyUI-daisyUI?style=for-the-badge&logo=DaisyUI&logoColor=white">
 	</a>
 	<a href="https://tailwindcss.com/">
 		<img title="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4.svg?style=for-the-badge&logo=Tailwind-CSS&logoColor=white">
