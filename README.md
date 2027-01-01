@@ -188,21 +188,40 @@ He had experienced several frameworks and tools over time. Check out his page to
 
 ## Stats
 <div align="center">
+	<a href="https://github.com/stats-organization/github-stats-extended">
+		<img height="auto" width="510px" alt="Language stat" src="https://github-stats-extended.vercel.app/api?username=KennethTrecy&custom_title=KennethTrecy%27s%20Overall%20Activity%20Stats&show=reviews%2Cdiscussions_started%2Cdiscussions_answered%2Cprs_merged%2Cprs_merged_percentage%2Cprs_commented%2Cprs_reviewed%2Cissues_commented%2Ccontributions%2Call_time_contribs&show_icons=true&include_all_commits=true&theme=tokyonight"/>
+	</a>
+	<br/>
+	<a href="https://github.com/stats-organization/github-stats-extended">
+		<img height="auto" width="325px" alt="Language stat" src="https://github-stats-extended.vercel.app/api/top-langs?username=KennethTrecy&layout=compact&size_weight=0.4&count_weight=0.6&langs_count=20&theme=tokyonight"/>
+	</a>
 	<br/>
 	<a href="https://git.io/streak-stats">
-		<img height="auto" width="470px" alt="Steak stat" src="https://streak-stats.demolab.com?user=KennethTrecy&theme=dark&hide_border=true&date_format=%5BY%20%5DM%20j&background=1A1B27&currStreakLabel=6C9FF4&ring=628FDA&currStreakNum=628FDA&fire=628FDA"/>
+		<img height="auto" width="470px" alt="Streak stat" src="https://streak-stats.demolab.com?user=KennethTrecy&theme=dark&hide_border=true&date_format=%5BY%20%5DM%20j&background=1A1B27&currStreakLabel=6C9FF4&ring=628FDA&currStreakNum=628FDA&fire=628FDA"/>
+	</a>
+	<a href="https://github.com/ryo-ma/github-profile-trophy">
+		<img height="auto" width="370px" alt="Stat trophy" src="https://github-trophy-jagratadeb.vercel.app/?username=KennethTrecy&theme=tokyonight&no-frame=true&row=2&column=4"/>
 	</a>
 </div>
 
 ---
 
-<small>The links to badge images were generated from [GitHub Profile Badges] maintained by [Aveek Saha] licensed under [MIT]. The badges are hosted on [Shields.io] and their logos came from [Simple Icons].</small>
+<small>The links to badge images were generated from [GitHub Profile Badges] maintained by [Aveek Saha] licensed under [MIT]. The badges are hosted on [Shields.io] and their logos came from [Simple Icons]. [Activity and language stats] were generated from the [public GitHub-Stats-Extended instance] of [Stats Organization]. The [streak stat] was generated from the [public streak stats instance] of [DenverCoder1]. The [stat trophies] were generated from the [public trophy instance] volunteered by [Jagrata Deb].</small>
 
-[MIT]: https://github.com/Aveek-Saha/GitHub-Profile-Badges/blob/master/LICENSE
-[GitHub Profile Badges]: https://home.aveek.io/GitHub-Profile-Badges/
+[Activity and language stats]: https://github.com/stats-organization/github-readme-stats-action
 [Aveek Saha]: https://github.com/Aveek-Saha
-[Simple Icons]: https://simpleicons.org/
+[DenverCoder1]: https://github.com/DenverCoder1
+[GitHub Profile Badges]: https://home.aveek.io/GitHub-Profile-Badges/
+[Jagrata Deb]: https://github.com/jagratadeb
+[MIT]: https://github.com/Aveek-Saha/GitHub-Profile-Badges/blob/master/LICENSE
+[public GitHub-Stats-Extended instance]: https://github-stats-extended.vercel.app
+[public streak stats instance]: https://streak-stats.demolab.com
+[public trophy instance]: https://github-trophy-jagratadeb.vercel.app
 [Shields.io]: https://shields.io/
+[Simple Icons]: https://simpleicons.org/
+[stat trophies]: https://github.com/ryo-ma/github-profile-trophy
+[Stats Organization]: https://github.com/stats-organization
+[streak stat]: https://github.com/DenverCoder1/github-readme-streak-stats
 
 </div>
 
