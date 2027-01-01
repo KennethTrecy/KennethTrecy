@@ -1,11 +1,5 @@
 # Kenneth Trecy Tobias
 
-> [!NOTE]
-> This repository has been moved to
-> **[KennethTrecy/KennethTrecy](https://github.com/KennethTrecy/KennethTrecy)**
-> which was archived due to usage of old SHA1 object format. The new
-> repository uses the new SHA256 object format instead.
-
 A developer specializing in back-end development and testing. Yet, he can also do front-end work.
 
 [![committers.top badge](https://user-badge.committers.top/philippines_private/KennethTrecy.svg)](https://user-badge.committers.top/philippines_private/KennethTrecy)
