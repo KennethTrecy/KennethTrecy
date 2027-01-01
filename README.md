@@ -2,8 +2,6 @@
 
 A developer specializing in back-end development and testing. Yet, he can also do front-end work.
 
-[![committers.top badge](https://user-badge.committers.top/philippines_private/KennethTrecy.svg)](https://user-badge.committers.top/philippines_private/KennethTrecy)
-
 ## Experienced Technologies, Frameworks, Libraries, and Languages
 He had experienced several frameworks and tools over time. Check out his page to [learn more about him].
 
@@ -40,6 +38,9 @@ He had experienced several frameworks and tools over time. Check out his page to
 	<a href="https://laravel.com/">
 		<img title="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20.svg?style=for-the-badge&logo=Laravel&logoColor=white">
 	</a>
+	<a href="https://codeigniter.com/">
+		<img title="Laravel" src="https://img.shields.io/badge/CodeIgniter-FF2D20.svg?style=for-the-badge&logo=CodeIgniter&logoColor=white">
+	</a>
 	<a href="https://expressjs.com/">
 		<img title="Express" src="https://img.shields.io/badge/Express-000000.svg?style=for-the-badge&logo=Express&logoColor=white">
 	</a>
@@ -63,6 +64,16 @@ He had experienced several frameworks and tools over time. Check out his page to
 	</a>
 	<a href="https://sequelize.org/">
 		<img title="Sequelize" src="https://img.shields.io/badge/Sequelize-52B0E7.svg?style=for-the-badge&logo=Sequelize&logoColor=white">
+	</a>
+</div>
+
+### Full Stack
+<div align="center">
+	<a href="https://wordpress.com/">
+		<img title="WordPress" src="https://img.shields.io/badge/wordpress-21759B.svg?style=for-the-badge&logo=WordPress&logoColor=white">
+	</a>
+	<a href="https://www.claris.com/filemaker/">
+		<img title="Claris FileMaker" src="https://img.shields.io/badge/claris filemaker-000000.svg?style=for-the-badge&logoColor=white">
 	</a>
 </div>
 
@@ -177,18 +188,9 @@ He had experienced several frameworks and tools over time. Check out his page to
 
 ## Stats
 <div align="center">
-	<a href="https://github.com/anuraghazra/github-readme-stats">
-		<img height="auto" width="510px" alt="General stat" src="https://github-readme-stats.vercel.app/api?username=kennethtrecy&show_icons=true&theme=tokyonight&cache_seconds=21600&hide_border=true&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage"/>
-	</a>
-	<a href="https://github.com/anuraghazra/github-readme-stats">
-		<img height="auto" width="325px" alt="Language stat" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kennethtrecy&theme=tokyonight&cache_seconds=21600&hide_border=true&size_weight=0.4&count_weight=0.6&layout=compact&langs_count=20"/>
-	</a>
 	<br/>
 	<a href="https://git.io/streak-stats">
 		<img height="auto" width="470px" alt="Steak stat" src="https://streak-stats.demolab.com?user=KennethTrecy&theme=dark&hide_border=true&date_format=%5BY%20%5DM%20j&background=1A1B27&currStreakLabel=6C9FF4&ring=628FDA&currStreakNum=628FDA&fire=628FDA"/>
-	</a>
-	<a href="https://github.com/ryo-ma/github-profile-trophy">
-		<img height="auto" width="370px" alt="Stat trophy" src="https://github-profile-trophy.vercel.app/?username=KennethTrecy&theme=tokyonight&no-frame=true&row=2&column=4"/>
 	</a>
 </div>
 
