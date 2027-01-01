@@ -1,6 +1,6 @@
 # Kenneth Trecy Tobias
 
-> [!NOTICE]
+> [!NOTE]
 > This repository has been moved to
 > **[KennethTrecy/KennethTrecy](https://github.com/KennethTrecy/KennethTrecy)**
 > which was archived due to usage of old SHA1 object format. The new
